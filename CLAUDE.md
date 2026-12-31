@@ -31,10 +31,12 @@
 - 試作で使った技術を、採用が決まったものとして扱わない。本体に取り込む前に人に確認する。
 - 各フォルダの `README.md` に、確かめたいこと、動かし方、結果を書く。
 
-## 現在地（2026-12-30）
+## 現在地（2026-12-31）
 
 - 決定済み: Claude Code（CLI）で当面ローカルで進める。pstack と TanStack Oracles を使う。
 - 決定済み: ハーネスの線引き（`docs/roles-and-deliverables.md` の2.2）。
 - 決定済み: 「1. 要件・企画」の必須4項目（題材は5店舗のカラオケ店）。詳細は `docs/decisions.md`。
-- 次は `docs/requirements/` にユーザーストーリーと受け入れ基準を書く。2以降の工程の必須項目は未決定。
+- 決定済み: ユーザーストーリーと受け入れ基準（`docs/requirements/user-stories.md`）。
+- 決定済み: 「2. ドメイン設計」。モデルは `docs/domain/model.md`、コンテキストは `docs/domain/context-map.md`、集約の理由は `docs/adr/0001-aggregate-unit-of-booking.md`。
+- 次は枠の数え方の設計（`docs/domain/model.md` の「I1の数え方」）。その後に技術選定①（バックエンドの言語とテストの仕組み）へ進む。3以降の工程の必須項目は未決定。
 - コードはまだない。ビルドとテストのコマンドは、技術スタックの確定後にここへ書く。
