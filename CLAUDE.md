@@ -37,5 +37,6 @@
 - 決定済み: ハーネスの線引き（`docs/roles-and-deliverables.md` の2.2）。
 - 決定済み: 「1. 要件・企画」の必須4項目（題材は5店舗のカラオケ店）。詳細は `docs/decisions.md`。
 - 決定済み: ユーザーストーリーと受け入れ基準（`docs/requirements/user-stories.md`）。
-- 次は「2. ドメイン設計」の必須項目と、`user-stories.md` のD1〜D9を決める。3以降の工程の必須項目は未決定。
+- 決定済み: 「2. ドメイン設計」。モデルは `docs/domain/model.md`、コンテキストは `docs/domain/context-map.md`、集約の理由は `docs/adr/0001-aggregate-unit-of-booking.md`。
+- 次は技術選定①（バックエンドの言語とテストの仕組み）。3以降の工程の必須項目は未決定。
 - コードはまだない。ビルドとテストのコマンドは、技術スタックの確定後にここへ書く。
